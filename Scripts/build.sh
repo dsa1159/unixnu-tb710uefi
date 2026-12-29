@@ -72,6 +72,8 @@ FD="$MU_ROOT/Build/tb710fuPkg/${BUILD_TYPE}_CLANGPDB/FV/SILICIUM_UEFI.fd"
 python3 -B "$PKG_LINK/Tools/ram_profile.py" --fd "$FD" --ram-gib "$RAM_GIB"
 mkdir -p "$DEST"
 cp "$FD" "$DEST/SILICIUM_UEFI.fd"
+MENU_EFI="$MU_ROOT/Build/tb710fuPkg/${BUILD_TYPE}_CLANGPDB/AARCH64/Tb710fuMenu.efi"
+[ -f "$MENU_EFI" ] && cp "$MENU_EFI" "$DEST/MENU.EFI"
 ( cd "$DEST" && sha256sum SILICIUM_UEFI.fd > SILICIUM_UEFI.fd.sha256 )
 ls -l "$DEST/SILICIUM_UEFI.fd"
 cat "$DEST/SILICIUM_UEFI.fd.sha256"
