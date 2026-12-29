@@ -88,5 +88,6 @@ jobs:
             unixnu-tb710uefi/Artifacts/SILICIUM_UEFI.fd.sha256
             unixnu-tb710uefi/Artifacts/12gb/SILICIUM_UEFI.fd
             unixnu-tb710uefi/Artifacts/12gb/SILICIUM_UEFI.fd.sha256
+            unixnu-tb710uefi/Artifacts/MENU.EFI
           if-no-files-found: error
           retention-days: 7
