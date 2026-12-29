@@ -1,3 +1,4 @@
+#pragma clang diagnostic ignored "-Wswitch"
 /** @file
   TB710FU 现代 UEFI 多系统启动菜单控制器。
 
